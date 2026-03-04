@@ -11,6 +11,7 @@ Let's dominate AoC 2025 🎄!
 - [Day07](./src/main/kotlin/days/Day7.kt) ★☆
 - [Day08](./src/main/kotlin/days/Day8.kt) ☆☆
 - [Day09](./src/main/kotlin/days/Day9.kt) ★☆
+- [Day10](./src/main/kotlin/days/Day10.kt) ☆☆
 
 ★ = completed the solution
 ☆ = had to get help
