@@ -4,7 +4,6 @@ import org.assertj.core.api.Assertions.assertThat
 import org.junit.jupiter.api.Test
 
 class InputReaderTest {
-
     @Test
     fun testReadInputAsString() {
         val testInputAsString = InputReader.getInputAsString(1)
@@ -13,7 +12,7 @@ class InputReaderTest {
 
     @Test
     fun testReadInputAsList() {
-        val testInputAsList = InputReader.getInputAsList(1)
+        val testInputAsList = InputReader.getInputAsList(1, null)
         assertThat(testInputAsList).contains("L68", "L30", "R48", "L5", "R60", "L55", "L1", "L99", "R14", "L82")
     }
 }

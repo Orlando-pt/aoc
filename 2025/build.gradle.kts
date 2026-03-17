@@ -20,7 +20,7 @@ dependencies {
 
     testImplementation("org.junit.jupiter", "junit-jupiter-api", "5.10.1")
     testImplementation("org.junit.jupiter", "junit-jupiter-engine", "5.10.1")
-    testImplementation("org.assertj:assertj-core:3.25.3")
+    testImplementation("org.assertj:assertj-core:3.27.7")
     testImplementation("com.github.stefanbirkner:system-lambda:1.2.1")
 }
 
