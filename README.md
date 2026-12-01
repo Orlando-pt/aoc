@@ -12,6 +12,7 @@ This repository is dedicated to my Advent of Code learning journey. The primary 
 - [2023 (Go)](./2023)
 - [2024 (Go)](./2024)
 - [2025 (Kotlin)](./2025)
+- [2026 (Lua)](./2026)
 
 ## What is Advent of Code?
 
