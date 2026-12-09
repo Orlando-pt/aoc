@@ -50,18 +50,28 @@ function Utils.hasValue(tab, val)
 end
 
 function Utils.printTable(tbl, indent)
-    indent = indent or 0
-    local prefix = string.rep("  ", indent)
+  indent = indent or 0
+  local prefix = string.rep("  ", indent)
 
-    for k, v in pairs(tbl) do
-        if type(v) == "table" then
-            print(prefix .. tostring(k) .. " = {")
-            Utils.printTable(v, indent + 1)
-            print(prefix .. "}")
-        else
-            print(prefix .. tostring(k) .. " = " .. tostring(v))
-        end
+  for k, v in pairs(tbl) do
+    if type(v) == "table" then
+      print(prefix .. tostring(k) .. " = {")
+      Utils.printTable(v, indent + 1)
+      print(prefix .. "}")
+    else
+      print(prefix .. tostring(k) .. " = " .. tostring(v))
     end
+  end
+end
+
+function Utils.getIndexes(str, char)
+  local indexes = {}
+
+  for index in str:gmatch("()" .. char) do
+    table.insert(indexes, index)
+  end
+
+  return indexes
 end
 
 return Utils

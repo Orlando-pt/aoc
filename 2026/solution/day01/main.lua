@@ -34,10 +34,14 @@ local function calculate(lines, descending)
   return res
 end
 
+---@param lines string[]
+---@return integer
 function Solution.part1(lines)
   return calculate(lines, true)
 end
 
+---@param lines string[]
+---@return integer
 function Solution.part2(lines)
   return calculate(lines, false)
 end

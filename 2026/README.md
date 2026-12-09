@@ -4,6 +4,8 @@ Let's dominate AoC 2026 🎄!
 
 - [Day01](./solution/day01/main.lua) ★★
 - [Day02](./solution/day02/main.lua) ★★
+- [Day03](./solution/day03/main.lua) ★☆
+- [Day04](./solution/day04/main.lua) ★★
 
 ★ = completed the solution
 ☆ = had to get help
