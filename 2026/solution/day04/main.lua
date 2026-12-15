@@ -37,8 +37,7 @@ function Solution.part1(lines)
   local res = 0
 
   for _, line in ipairs(lines) do
-    local lineRes = getShortestNrOfInstructions(line)
-    res = res + lineRes
+    res = res + getShortestNrOfInstructions(line)
   end
 
   return res
