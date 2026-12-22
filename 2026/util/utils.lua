@@ -1,5 +1,8 @@
 local Utils = {}
 
+---@param inputstr string
+---@param sep string
+---@return string[]
 function Utils.splitStr(inputstr, sep)
   if sep == nil then
     sep = "%s"
